@@ -1,4 +1,4 @@
-#Database
+# Database
 ### `IN` condition SQL
 `IN` condition with grouping of columns:  
 `SELECT * FROM `tbl_document_details` where (id,some_id) IN ((1,8),(3,9),(6,10))`
