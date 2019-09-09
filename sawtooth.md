@@ -1,0 +1,1 @@
+`docker run --rm -v $(pwd)/:/root/.sawtooth/keys/ sawtooth-validator:1-2-nightly sawtooth keygen validator`
