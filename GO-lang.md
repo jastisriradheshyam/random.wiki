@@ -25,3 +25,5 @@ func main() {
 	fmt.Println("Final Object : ", finalObject)
 }
 ```
+
+[GO Lang play](https://play.golang.org/p/giQVTg1edFf)
