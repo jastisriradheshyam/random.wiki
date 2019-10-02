@@ -11,3 +11,4 @@ Lock - `dm-tool lock`
   - [KDE Community Home - KDE.org](https://kde.org/)
 - Awesome
   - [awesomeWM/awesome: awesome window manager](https://github.com/awesomeWM/awesome)
+  - [about - awesome window manager](https://awesomewm.org/)
